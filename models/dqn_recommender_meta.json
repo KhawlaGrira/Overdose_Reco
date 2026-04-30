@@ -1,0 +1,86 @@
+{
+  "best_variant": "dueling_dqn",
+  "mean_reward": 50.184000000000005,
+  "std_reward": 3.3424308519399477,
+  "validation_accuracy": 0.9257,
+  "safety_sensitivity": {
+    "accuracy": 0.9257,
+    "total_scenarios": 175,
+    "total_correct": 162,
+    "total_errors": 13,
+    "per_class_metrics": {
+      "KEEP": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 62
+      },
+      "REDUCE": {
+        "precision": 0.658,
+        "recall": 1.0,
+        "f1": 0.794,
+        "support": 25
+      },
+      "SUBSTITUTE": {
+        "precision": 1.0,
+        "recall": 0.794,
+        "f1": 0.885,
+        "support": 63
+      },
+      "ELIMINATE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      }
+    },
+    "category_accuracy": {
+      "safe": 1.0,
+      "low_risk": 1.0,
+      "moderate": 1.0,
+      "high_risk": 1.0,
+      "critical": 1.0,
+      "vulnerable": 1.0,
+      "edge_case": 0.48
+    },
+    "confusion_matrix": [
+      [
+        62,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        25,
+        0,
+        0
+      ],
+      [
+        0,
+        13,
+        50,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        25
+      ]
+    ],
+    "safe_accuracy": 1.0,
+    "dangerous_accuracy": 1.0,
+    "critical_accuracy": 1.0,
+    "vulnerable_accuracy": 1.0,
+    "overall_sensitivity": 1.0
+  },
+  "training_config": {
+    "total_timesteps": 50000,
+    "learning_rate": 0.0003,
+    "batch_size": 64,
+    "gamma": 0.99,
+    "observation_space": 21,
+    "action_space": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "demo_product": {
+    "name": "body lotion",
+    "edcs_detected": 1,
+    "recommendation": "REDUCE",
+    "risk_level": 0.295
+  },
+  "pregnant_override": {
+    "action": "SUBSTITUTE",
+    "safety_override": false
+  },
+  "alternatives_found": 3
+}

@@ -1,0 +1,1310 @@
+[
+  {
+    "name": "Methylparaben",
+    "cas": "99-76-3",
+    "inci": "METHYLPARABEN",
+    "category": "paraben",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 7456,
+      "molecular_weight": "152.15",
+      "molecular_formula": "C8H8O3",
+      "smiles": null,
+      "inchikey": "LXCFILQKKLGQFO-UHFFFAOYSA-N",
+      "iupac_name": "methyl 4-hydroxybenzoate",
+      "xlogp": 2
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 23.0
+  },
+  {
+    "name": "Ethylparaben",
+    "cas": "120-47-8",
+    "inci": "ETHYLPARABEN",
+    "category": "paraben",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 8434,
+      "molecular_weight": "166.17",
+      "molecular_formula": "C9H10O3",
+      "smiles": null,
+      "inchikey": "NUVBSKCKDOMJSU-UHFFFAOYSA-N",
+      "iupac_name": "ethyl 4-hydroxybenzoate",
+      "xlogp": 2.5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 23.0
+  },
+  {
+    "name": "Propylparaben",
+    "cas": "94-13-3",
+    "inci": "PROPYLPARABEN",
+    "category": "paraben",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 7175,
+      "molecular_weight": "180.20",
+      "molecular_formula": "C10H12O3",
+      "smiles": null,
+      "inchikey": "QELSKZZBTMNZEB-UHFFFAOYSA-N",
+      "iupac_name": "propyl 4-hydroxybenzoate",
+      "xlogp": 3
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 33.0
+  },
+  {
+    "name": "Butylparaben",
+    "cas": "94-26-8",
+    "inci": "BUTYLPARABEN",
+    "category": "paraben",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 7184,
+      "molecular_weight": "194.23",
+      "molecular_formula": "C11H14O3",
+      "smiles": null,
+      "inchikey": "QFOHBWFCKVYLES-UHFFFAOYSA-N",
+      "iupac_name": "butyl 4-hydroxybenzoate",
+      "xlogp": 3.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  },
+  {
+    "name": "Isobutylparaben",
+    "cas": "4247-02-3",
+    "inci": "ISOBUTYLPARABEN",
+    "category": "paraben",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 20240,
+      "molecular_weight": "194.23",
+      "molecular_formula": "C11H14O3",
+      "smiles": null,
+      "inchikey": "XPJVKCRENWUEJH-UHFFFAOYSA-N",
+      "iupac_name": "2-methylpropyl 4-hydroxybenzoate",
+      "xlogp": 3.4
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 35.0
+  },
+  {
+    "name": "Diethylphthalate",
+    "cas": "84-66-2",
+    "inci": "DIETHYL PHTHALATE",
+    "category": "phthalate",
+    "mechanism": "Anti-androgen",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 6781,
+      "molecular_weight": "222.24",
+      "molecular_formula": "C12H14O4",
+      "smiles": null,
+      "inchikey": "FLKPEMZONWLCSK-UHFFFAOYSA-N",
+      "iupac_name": "diethyl benzene-1,2-dicarboxylate",
+      "xlogp": 2.5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 23.0
+  },
+  {
+    "name": "Dibutylphthalate",
+    "cas": "84-74-2",
+    "inci": "DIBUTYL PHTHALATE",
+    "category": "phthalate",
+    "mechanism": "Anti-androgen + reproductive toxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 3026,
+      "molecular_weight": "278.34",
+      "molecular_formula": "C16H22O4",
+      "smiles": null,
+      "inchikey": "DOIRQSBPFJWKBE-UHFFFAOYSA-N",
+      "iupac_name": "dibutyl benzene-1,2-dicarboxylate",
+      "xlogp": 4.7
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 54.5
+  },
+  {
+    "name": "DEHP",
+    "cas": "117-81-7",
+    "inci": "BIS(2-ETHYLHEXYL) PHTHALATE",
+    "category": "phthalate",
+    "mechanism": "Anti-androgen + reproductive toxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 8343,
+      "molecular_weight": "390.6",
+      "molecular_formula": "C24H38O4",
+      "smiles": null,
+      "inchikey": "BJQHLKABXJIVAM-UHFFFAOYSA-N",
+      "iupac_name": "bis(2-ethylhexyl) benzene-1,2-dicarboxylate",
+      "xlogp": 7.4
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 66.0
+  },
+  {
+    "name": "Dimethylphthalate",
+    "cas": "131-11-3",
+    "inci": "DIMETHYL PHTHALATE",
+    "category": "phthalate",
+    "mechanism": "Anti-androgen",
+    "severity": "low",
+    "pubchem": {
+      "cid": 8554,
+      "molecular_weight": "194.18",
+      "molecular_formula": "C10H10O4",
+      "smiles": null,
+      "inchikey": "NIQCNGHVCWTJSM-UHFFFAOYSA-N",
+      "iupac_name": "dimethyl benzene-1,2-dicarboxylate",
+      "xlogp": 1.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 13.0
+  },
+  {
+    "name": "Benzylbutylphthalate",
+    "cas": "85-68-7",
+    "inci": "BUTYL BENZYL PHTHALATE",
+    "category": "phthalate",
+    "mechanism": "Anti-androgen + estrogen agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 2347,
+      "molecular_weight": "312.4",
+      "molecular_formula": "C19H20O4",
+      "smiles": null,
+      "inchikey": "IRIAEXORFWYRCZ-UHFFFAOYSA-N",
+      "iupac_name": "2-O-benzyl 1-O-butyl benzene-1,2-dicarboxylate",
+      "xlogp": 4.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 45.5
+  },
+  {
+    "name": "Bisphenol A",
+    "cas": "80-05-7",
+    "inci": "BISPHENOL A",
+    "category": "bisphenol",
+    "mechanism": "Estrogen receptor agonist + thyroid disruption",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 6623,
+      "molecular_weight": "228.29",
+      "molecular_formula": "C15H16O2",
+      "smiles": null,
+      "inchikey": "IISBACLAFKSPIT-UHFFFAOYSA-N",
+      "iupac_name": "4-[2-(4-hydroxyphenyl)propan-2-yl]phenol",
+      "xlogp": 3.3
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 47.5
+  },
+  {
+    "name": "Bisphenol S",
+    "cas": "80-09-1",
+    "inci": "BISPHENOL S",
+    "category": "bisphenol",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 6626,
+      "molecular_weight": "250.27",
+      "molecular_formula": "C12H10O4S",
+      "smiles": null,
+      "inchikey": "VPWNQTHUCYMVMZ-UHFFFAOYSA-N",
+      "iupac_name": "4-(4-hydroxyphenyl)sulfonylphenol",
+      "xlogp": 1.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 33.0
+  },
+  {
+    "name": "Bisphenol F",
+    "cas": "620-92-8",
+    "inci": "BISPHENOL F",
+    "category": "bisphenol",
+    "mechanism": "Estrogen receptor agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 12111,
+      "molecular_weight": "200.23",
+      "molecular_formula": "C13H12O2",
+      "smiles": null,
+      "inchikey": "PXKLMJQFEQBVLD-UHFFFAOYSA-N",
+      "iupac_name": "4-[(4-hydroxyphenyl)methyl]phenol",
+      "xlogp": 2.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 33.0
+  },
+  {
+    "name": "Benzophenone-3",
+    "cas": "131-57-7",
+    "inci": "BENZOPHENONE-3",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist + anti-androgen",
+    "severity": "high",
+    "pubchem": {
+      "cid": 4632,
+      "molecular_weight": "228.24",
+      "molecular_formula": "C14H12O3",
+      "smiles": null,
+      "inchikey": "DXGLGDHPHMLXJC-UHFFFAOYSA-N",
+      "iupac_name": "(2-hydroxy-4-methoxyphenyl)-phenylmethanone",
+      "xlogp": 3.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 39.0
+  },
+  {
+    "name": "Octinoxate",
+    "cas": "5466-77-3",
+    "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist + thyroid disruption",
+    "severity": "high",
+    "pubchem": {
+      "cid": 5355130,
+      "molecular_weight": "290.4",
+      "molecular_formula": "C18H26O3",
+      "smiles": null,
+      "inchikey": "YBGZDTIWKVFICR-JLHYYAGUSA-N",
+      "iupac_name": "2-ethylhexyl (E)-3-(4-methoxyphenyl)prop-2-enoate",
+      "xlogp": 5.3
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 47.5
+  },
+  {
+    "name": "Homosalate",
+    "cas": "118-56-9",
+    "inci": "HOMOSALATE",
+    "category": "uv_filter",
+    "mechanism": "Estrogen/androgen disruption",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 8362,
+      "molecular_weight": "262.34",
+      "molecular_formula": "C16H22O3",
+      "smiles": null,
+      "inchikey": "WSSJONWNBBTCMG-UHFFFAOYSA-N",
+      "iupac_name": "(3,3,5-trimethylcyclohexyl) 2-hydroxybenzoate",
+      "xlogp": 5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  },
+  {
+    "name": "Octocrylene",
+    "cas": "6197-30-4",
+    "inci": "OCTOCRYLENE",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 22571,
+      "molecular_weight": "361.5",
+      "molecular_formula": "C24H27NO2",
+      "smiles": null,
+      "inchikey": "FMJSMJQBSVNSBF-UHFFFAOYSA-N",
+      "iupac_name": "2-ethylhexyl 2-cyano-3,3-diphenylprop-2-enoate",
+      "xlogp": 7.1
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 43.0
+  },
+  {
+    "name": "4-MBC",
+    "cas": "36861-47-9",
+    "inci": "4-METHYLBENZYLIDENE CAMPHOR",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist + thyroid disruption",
+    "severity": "high",
+    "pubchem": {
+      "cid": 37563,
+      "molecular_weight": "254.4",
+      "molecular_formula": "C18H22O",
+      "smiles": null,
+      "inchikey": "HEOCBCNFKCOKBX-UHFFFAOYSA-N",
+      "iupac_name": "1,7,7-trimethyl-3-[(4-methylphenyl)methylidene]bicyclo[2.2.1]heptan-2-one",
+      "xlogp": 4.5
+    },
+    "risk_score": 43.5
+  },
+  {
+    "name": "Triclosan",
+    "cas": "3380-34-5",
+    "inci": "TRICLOSAN",
+    "category": "phenol",
+    "mechanism": "Thyroid disruption + estrogen agonist",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 5564,
+      "molecular_weight": "289.5",
+      "molecular_formula": "C12H7Cl3O2",
+      "smiles": null,
+      "inchikey": "XEFQLINVKFYRCS-UHFFFAOYSA-N",
+      "iupac_name": "5-chloro-2-(2,4-dichlorophenoxy)phenol",
+      "xlogp": 5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 56.0
+  },
+  {
+    "name": "Resorcinol",
+    "cas": "108-46-3",
+    "inci": "RESORCINOL",
+    "category": "phenol",
+    "mechanism": "Thyroid disruption",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 5054,
+      "molecular_weight": "110.11",
+      "molecular_formula": "C6H6O2",
+      "smiles": null,
+      "inchikey": "GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "iupac_name": "benzene-1,3-diol",
+      "xlogp": 0.8
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 23.0
+  },
+  {
+    "name": "4-Nonylphenol",
+    "cas": "104-40-5",
+    "inci": "NONYLPHENOL",
+    "category": "phenol",
+    "mechanism": "Estrogen agonist",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 1752,
+      "molecular_weight": "220.35",
+      "molecular_formula": "C15H24O",
+      "smiles": null,
+      "inchikey": "IGFHQQFPSIBGKE-UHFFFAOYSA-N",
+      "iupac_name": "4-nonylphenol",
+      "xlogp": 5.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 57.5
+  },
+  {
+    "name": "Galaxolide",
+    "cas": "1222-05-5",
+    "inci": "HEXAMETHYLINDANOPYRAN",
+    "category": "musk",
+    "mechanism": "Estrogen agonist + bioaccumulation",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 91497,
+      "molecular_weight": "258.4",
+      "molecular_formula": "C18H26O",
+      "smiles": null,
+      "inchikey": "ONKNPOPIGWHAQC-UHFFFAOYSA-N",
+      "iupac_name": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+      "xlogp": 4.8
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 32.0
+  },
+  {
+    "name": "Tonalide",
+    "cas": "21145-77-7",
+    "inci": "ACETYL HEXAMETHYL TETRALIN",
+    "category": "musk",
+    "mechanism": "Estrogen agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 89440,
+      "molecular_weight": "258.4",
+      "molecular_formula": "C18H26O",
+      "smiles": null,
+      "inchikey": "DNRJTBAOUJJKDY-UHFFFAOYSA-N",
+      "iupac_name": "1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",
+      "xlogp": 5.3
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 34.5
+  },
+  {
+    "name": "Musk Ketone",
+    "cas": "81-14-1",
+    "inci": "MUSK KETONE",
+    "category": "musk",
+    "mechanism": "Estrogen agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 6669,
+      "molecular_weight": "294.30",
+      "molecular_formula": "C14H18N2O5",
+      "smiles": null,
+      "inchikey": "WXCMHFPAUCOJIG-UHFFFAOYSA-N",
+      "iupac_name": "1-(4-tert-butyl-2,6-dimethyl-3,5-dinitrophenyl)ethanone",
+      "xlogp": 3.7
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 26.5
+  },
+  {
+    "name": "Musk Xylene",
+    "cas": "81-15-2",
+    "inci": "MUSK XYLENE",
+    "category": "musk",
+    "mechanism": "Estrogen agonist + possible carcinogen",
+    "severity": "high",
+    "pubchem": {
+      "cid": 62329,
+      "molecular_weight": "297.26",
+      "molecular_formula": "C12H15N3O6",
+      "smiles": null,
+      "inchikey": "XMWRWTSZNLOZFN-UHFFFAOYSA-N",
+      "iupac_name": "1-tert-butyl-3,5-dimethyl-2,4,6-trinitrobenzene",
+      "xlogp": 3.8
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 40.0
+  },
+  {
+    "name": "Cyclotetrasiloxane (D4)",
+    "cas": "556-67-2",
+    "inci": "CYCLOTETRASILOXANE",
+    "category": "siloxane",
+    "mechanism": "Estrogen agonist + reproductive toxicant",
+    "severity": "high",
+    "pubchem": {
+      "cid": 11169,
+      "molecular_weight": "296.61",
+      "molecular_formula": "C8H24O4Si4",
+      "smiles": null,
+      "inchikey": "HMMGMWAXVFQUOA-UHFFFAOYSA-N",
+      "iupac_name": "2,2,4,4,6,6,8,8-octamethyl-1,3,5,7,2,4,6,8-tetraoxatetrasilocane",
+      "xlogp": null
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  },
+  {
+    "name": "Cyclopentasiloxane (D5)",
+    "cas": "541-02-6",
+    "inci": "CYCLOPENTASILOXANE",
+    "category": "siloxane",
+    "mechanism": "Weak estrogen agonist",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 10913,
+      "molecular_weight": "370.77",
+      "molecular_formula": "C10H30O5Si5",
+      "smiles": null,
+      "inchikey": "XMSXQFUHVRWGNA-UHFFFAOYSA-N",
+      "iupac_name": "2,2,4,4,6,6,8,8,10,10-decamethyl-1,3,5,7,9,2,4,6,8,10-pentaoxapentasilecane",
+      "xlogp": null
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 23.0
+  },
+  {
+    "name": "Cyclohexasiloxane (D6)",
+    "cas": "540-97-6",
+    "inci": "CYCLOMETHICONE",
+    "category": "siloxane",
+    "mechanism": "Bioaccumulation potential",
+    "severity": "low",
+    "pubchem": {
+      "cid": 10911,
+      "molecular_weight": "444.92",
+      "molecular_formula": "C12H36O6Si6",
+      "smiles": null,
+      "inchikey": "IUMSDRXLFWAGNT-UHFFFAOYSA-N",
+      "iupac_name": "2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-1,3,5,7,9,11-hexaoxa-2,4,6,8,10,12-hexasilacyclododecane",
+      "xlogp": null
+    },
+    "risk_score": 10.0
+  },
+  {
+    "name": "Lead Acetate",
+    "cas": "301-04-2",
+    "inci": "LEAD ACETATE",
+    "category": "heavy_metal",
+    "mechanism": "Neurotoxicant + reproductive toxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 9317,
+      "molecular_weight": "325",
+      "molecular_formula": "C4H6O4Pb",
+      "smiles": null,
+      "inchikey": "GUWSLQUAAYEZAF-UHFFFAOYSA-L",
+      "iupac_name": "lead(2+) diacetate",
+      "xlogp": null
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 46.0
+  },
+  {
+    "name": "Mercury",
+    "cas": "7439-97-6",
+    "inci": "MERCURY",
+    "category": "heavy_metal",
+    "mechanism": "Neurotoxicant + thyroid disruption",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 23931,
+      "molecular_weight": "200.59",
+      "molecular_formula": "Hg",
+      "smiles": null,
+      "inchikey": "QSHDDOUJBYECFT-UHFFFAOYSA-N",
+      "iupac_name": "mercury",
+      "xlogp": null
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 46.0
+  },
+  {
+    "name": "DMDM Hydantoin",
+    "cas": "6440-58-0",
+    "inci": "DMDM HYDANTOIN",
+    "category": "formaldehyde_releaser",
+    "mechanism": "Formaldehyde release + sensitizer",
+    "severity": "high",
+    "pubchem": {
+      "cid": 22947,
+      "molecular_weight": "188.18",
+      "molecular_formula": "C7H12N2O4",
+      "smiles": null,
+      "inchikey": "WSDISUOETYTPRL-UHFFFAOYSA-N",
+      "iupac_name": "1,3-bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",
+      "xlogp": -0.2
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 30.0
+  },
+  {
+    "name": "Imidazolidinyl Urea",
+    "cas": "39236-46-9",
+    "inci": "IMIDAZOLIDINYL UREA",
+    "category": "formaldehyde_releaser",
+    "mechanism": "Formaldehyde release",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 38258,
+      "molecular_weight": "388.29",
+      "molecular_formula": "C11H16N8O8",
+      "smiles": null,
+      "inchikey": "ZCTXEAQXZGPWFG-UHFFFAOYSA-N",
+      "iupac_name": "1-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]-3-[[[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]carbamoylamino]methyl]urea",
+      "xlogp": -3.4
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 20.0
+  },
+  {
+    "name": "Diazolidinyl Urea",
+    "cas": "78491-02-8",
+    "inci": "DIAZOLIDINYL UREA",
+    "category": "formaldehyde_releaser",
+    "mechanism": "Formaldehyde release",
+    "severity": "moderate",
+    "pubchem": {
+      "cid": 62277,
+      "molecular_weight": "278.22",
+      "molecular_formula": "C8H14N4O7",
+      "smiles": null,
+      "inchikey": "SOROIESOUPGGFO-UHFFFAOYSA-N",
+      "iupac_name": "1-[1,3-bis(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]-1,3-bis(hydroxymethyl)urea",
+      "xlogp": -2.5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 20.0
+  },
+  {
+    "name": "Quaternium-15",
+    "cas": "51229-78-8",
+    "inci": "QUATERNIUM-15",
+    "category": "formaldehyde_releaser",
+    "mechanism": "Formaldehyde release + strong sensitizer",
+    "severity": "high",
+    "pubchem": {
+      "cid": 6435993,
+      "molecular_weight": "251.15",
+      "molecular_formula": "C9H16Cl2N4",
+      "smiles": null,
+      "inchikey": "UKHVLWKBNNSRRR-ODZAUARKSA-M",
+      "iupac_name": "1-[(Z)-3-chloroprop-2-enyl]-3,5,7-triaza-1-azoniatricyclo[3.3.1.13,7]decane chloride",
+      "xlogp": null
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 30.0
+  },
+  {
+    "name": "Bronopol",
+    "cas": "52-51-7",
+    "inci": "2-BROMO-2-NITROPROPANE-1,3-DIOL",
+    "category": "formaldehyde_releaser",
+    "mechanism": "Formaldehyde release + nitrosamine precursor",
+    "severity": "high",
+    "pubchem": {
+      "cid": 2450,
+      "molecular_weight": "199.99",
+      "molecular_formula": "C3H6BrNO4",
+      "smiles": null,
+      "inchikey": "LVDKZNITIUWNER-UHFFFAOYSA-N",
+      "iupac_name": "2-bromo-2-nitropropane-1,3-diol",
+      "xlogp": -0.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 30.0
+  },
+  {
+    "name": "Butylated Hydroxyanisole (BHA)",
+    "cas": "25013-16-5",
+    "inci": "BHA",
+    "category": "antioxidant",
+    "mechanism": "Estrogen agonist + possible carcinogen",
+    "severity": "high",
+    "pubchem": {
+      "cid": 8456,
+      "molecular_weight": "180.24",
+      "molecular_formula": "C11H16O2",
+      "smiles": null,
+      "inchikey": "MRBKEAMVRSLQPH-UHFFFAOYSA-N",
+      "iupac_name": "2-tert-butyl-4-methoxyphenol",
+      "xlogp": 3.2
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 37.0
+  },
+  {
+    "name": "Butylated Hydroxytoluene (BHT)",
+    "cas": "128-37-0",
+    "inci": "BHT",
+    "category": "antioxidant",
+    "mechanism": "Weak estrogen agonist",
+    "severity": "low",
+    "pubchem": {
+      "cid": 31404,
+      "molecular_weight": "220.35",
+      "molecular_formula": "C15H24O",
+      "smiles": null,
+      "inchikey": "NLZUEZXRPGMBCV-UHFFFAOYSA-N",
+      "iupac_name": "2,6-ditert-butyl-4-methylphenol",
+      "xlogp": 5.3
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 24.5
+  },
+  {
+    "name": "Styrene",
+    "cas": "100-42-5",
+    "inci": "STYRENE",
+    "category": "solvent",
+    "mechanism": "Possible carcinogen + neurotoxicant",
+    "severity": "high",
+    "pubchem": {
+      "cid": 7501,
+      "molecular_weight": "104.15",
+      "molecular_formula": "C8H8",
+      "smiles": null,
+      "inchikey": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+      "iupac_name": "styrene",
+      "xlogp": 2.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  },
+  {
+    "name": "Toluene",
+    "cas": "108-88-3",
+    "inci": "TOLUENE",
+    "category": "solvent",
+    "mechanism": "Reproductive toxicant + neurotoxicant",
+    "severity": "high",
+    "pubchem": {
+      "cid": 1140,
+      "molecular_weight": "92.14",
+      "molecular_formula": "C7H8",
+      "smiles": null,
+      "inchikey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+      "iupac_name": "toluene",
+      "xlogp": 2.7
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  },
+  {
+    "name": "Ethylene Oxide",
+    "cas": "75-21-8",
+    "inci": "ETHYLENE OXIDE",
+    "category": "sterilizer",
+    "mechanism": "Carcinogen + reproductive toxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 6354,
+      "molecular_weight": "44.05",
+      "molecular_formula": "C2H4O",
+      "smiles": null,
+      "inchikey": "IAYPIBMASNFSPL-UHFFFAOYSA-N",
+      "iupac_name": "oxirane",
+      "xlogp": -0.1
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 46.0
+  },
+  {
+    "name": "Atrazine",
+    "cas": "1912-24-9",
+    "inci": "ATRAZINE",
+    "category": "pesticide",
+    "mechanism": "Aromatase induction + HPG axis disruption",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 2256,
+      "molecular_weight": "215.68",
+      "molecular_formula": "C8H14ClN5",
+      "smiles": null,
+      "inchikey": "MXWJVTOOROXGIU-UHFFFAOYSA-N",
+      "iupac_name": "6-chloro-4-N-ethyl-2-N-propan-2-yl-1,3,5-triazine-2,4-diamine",
+      "xlogp": 2.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 43.0
+  },
+  {
+    "name": "Vinclozolin",
+    "cas": "50471-44-8",
+    "inci": "VINCLOZOLIN",
+    "category": "pesticide",
+    "mechanism": "Anti-androgen",
+    "severity": "high",
+    "pubchem": {
+      "cid": 39676,
+      "molecular_weight": "286.11",
+      "molecular_formula": "C12H9Cl2NO3",
+      "smiles": null,
+      "inchikey": "FSCWZHGZWWDELK-UHFFFAOYSA-N",
+      "iupac_name": "3-(3,5-dichlorophenyl)-5-ethenyl-5-methyl-1,3-oxazolidine-2,4-dione",
+      "xlogp": 3.1
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 33.5
+  },
+  {
+    "name": "Linuron",
+    "cas": "330-55-2",
+    "inci": "LINURON",
+    "category": "pesticide",
+    "mechanism": "Anti-androgen",
+    "severity": "high",
+    "pubchem": {
+      "cid": 9502,
+      "molecular_weight": "249.09",
+      "molecular_formula": "C9H10Cl2N2O2",
+      "smiles": null,
+      "inchikey": "XKJMBINCVNINCA-UHFFFAOYSA-N",
+      "iupac_name": "3-(3,4-dichlorophenyl)-1-methoxy-1-methylurea",
+      "xlogp": 3.2
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 34.0
+  },
+  {
+    "name": "Methoxychlor",
+    "cas": "72-43-5",
+    "inci": "METHOXYCHLOR",
+    "category": "pesticide",
+    "mechanism": "Estrogen agonist + anti-androgen",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 4115,
+      "molecular_weight": "345.6",
+      "molecular_formula": "C16H15Cl3O2",
+      "smiles": null,
+      "inchikey": "IAKOZHOLGAGEJT-UHFFFAOYSA-N",
+      "iupac_name": "1-methoxy-4-[2,2,2-trichloro-1-(4-methoxyphenyl)ethyl]benzene",
+      "xlogp": 5.1
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 56.5
+  },
+  {
+    "name": "DDT",
+    "cas": "50-29-3",
+    "inci": "DDT",
+    "category": "pesticide",
+    "mechanism": "Estrogen agonist + anti-androgen",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 3036,
+      "molecular_weight": "354.5",
+      "molecular_formula": "C14H9Cl5",
+      "smiles": null,
+      "inchikey": "YVGGHNCTFXOJCH-UHFFFAOYSA-N",
+      "iupac_name": "1-chloro-4-[2,2,2-trichloro-1-(4-chlorophenyl)ethyl]benzene",
+      "xlogp": 6.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 65.5
+  },
+  {
+    "name": "PFOA",
+    "cas": "335-67-1",
+    "inci": "PERFLUOROOCTANOIC ACID",
+    "category": "pfas",
+    "mechanism": "Thyroid disruption + immunotoxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 9554,
+      "molecular_weight": "414.07",
+      "molecular_formula": "C8HF15O2",
+      "smiles": null,
+      "inchikey": "SNGREZUHAYWORS-UHFFFAOYSA-N",
+      "iupac_name": "2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-pentadecafluorooctanoic acid",
+      "xlogp": 4.9
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 52.5
+  },
+  {
+    "name": "PFOS",
+    "cas": "1763-23-1",
+    "inci": "PERFLUOROOCTANE SULFONATE",
+    "category": "pfas",
+    "mechanism": "Thyroid disruption + reproductive toxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 74483,
+      "molecular_weight": "500.13",
+      "molecular_formula": "C8HF17O3S",
+      "smiles": null,
+      "inchikey": "YFSUTJLHUFNCNZ-UHFFFAOYSA-N",
+      "iupac_name": "1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane-1-sulfonic acid",
+      "xlogp": 5
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 56.0
+  },
+  {
+    "name": "TCDD",
+    "cas": "1746-01-6",
+    "inci": "2,3,7,8-TETRACHLORODIBENZO-P-DIOXIN",
+    "category": "dioxin",
+    "mechanism": "AhR agonist + multi-system EDC",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 15625,
+      "molecular_weight": "322.0",
+      "molecular_formula": "C12H4Cl4O2",
+      "smiles": null,
+      "inchikey": "HGUFODBRKLSHSI-UHFFFAOYSA-N",
+      "iupac_name": "2,3,7,8-tetrachlorodibenzo-p-dioxin",
+      "xlogp": 6.4
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 57.0
+  },
+  {
+    "name": "TBBPA",
+    "cas": "79-94-7",
+    "inci": "TETRABROMOBISPHENOL A",
+    "category": "flame_retardant",
+    "mechanism": "Thyroid disruption",
+    "severity": "high",
+    "pubchem": {
+      "cid": 6618,
+      "molecular_weight": "543.9",
+      "molecular_formula": "C15H12Br4O2",
+      "smiles": null,
+      "inchikey": "VEORPZCZECFIRK-UHFFFAOYSA-N",
+      "iupac_name": "2,6-dibromo-4-[2-(3,5-dibromo-4-hydroxyphenyl)propan-2-yl]phenol",
+      "xlogp": 6.8
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 52.0
+  },
+  {
+    "name": "HBCD",
+    "cas": "3194-55-6",
+    "inci": "HEXABROMOCYCLODODECANE",
+    "category": "flame_retardant",
+    "mechanism": "Thyroid disruption + neurotoxicant",
+    "severity": "critical",
+    "pubchem": {
+      "cid": 18529,
+      "molecular_weight": "641.7",
+      "molecular_formula": "C12H18Br6",
+      "smiles": null,
+      "inchikey": "DEIGXXQKDWULML-UHFFFAOYSA-N",
+      "iupac_name": "1,2,5,6,9,10-hexabromocyclododecane",
+      "xlogp": 7.1
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 66.0
+  },
+  {
+    "name": "Oxybenzone",
+    "cas": "131-57-7",
+    "inci": "OXYBENZONE",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist + anti-androgen + thyroid",
+    "severity": "high",
+    "pubchem": {
+      "cid": 4632,
+      "molecular_weight": "228.24",
+      "molecular_formula": "C14H12O3",
+      "smiles": null,
+      "inchikey": "DXGLGDHPHMLXJC-UHFFFAOYSA-N",
+      "iupac_name": "(2-hydroxy-4-methoxyphenyl)-phenylmethanone",
+      "xlogp": 3.6
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 42.0
+  },
+  {
+    "name": "Octisalate",
+    "cas": "118-60-5",
+    "inci": "ETHYLHEXYL SALICYLATE",
+    "category": "uv_filter",
+    "mechanism": "Weak estrogen agonist",
+    "severity": "low",
+    "pubchem": {
+      "cid": 8364,
+      "molecular_weight": "250.33",
+      "molecular_formula": "C15H22O3",
+      "smiles": null,
+      "inchikey": "FMRHJJZUHUTGKE-UHFFFAOYSA-N",
+      "iupac_name": "2-ethylhexyl 2-hydroxybenzoate",
+      "xlogp": 5.7
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 26.5
+  },
+  {
+    "name": "Avobenzone",
+    "cas": "70356-09-1",
+    "inci": "BUTYL METHOXYDIBENZOYLMETHANE",
+    "category": "uv_filter",
+    "mechanism": "Possible hormone disruption under UV",
+    "severity": "low",
+    "pubchem": {
+      "cid": 51040,
+      "molecular_weight": "310.4",
+      "molecular_formula": "C20H22O3",
+      "smiles": null,
+      "inchikey": "XNEFYCZVKIDDMS-UHFFFAOYSA-N",
+      "iupac_name": "1-(4-tert-butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione",
+      "xlogp": 4.8
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 19.0
+  },
+  {
+    "name": "Benzophenone-1",
+    "cas": "131-56-6",
+    "inci": "BENZOPHENONE-1",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist",
+    "severity": "high",
+    "pubchem": {
+      "cid": 8572,
+      "molecular_weight": "214.22",
+      "molecular_formula": "C13H10O3",
+      "smiles": null,
+      "inchikey": "ZXDDPOHVAMWLBH-UHFFFAOYSA-N",
+      "iupac_name": "(2,4-dihydroxyphenyl)-phenylmethanone",
+      "xlogp": 3.2
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 34.0
+  },
+  {
+    "name": "Benzophenone-2",
+    "cas": "131-55-5",
+    "inci": "BENZOPHENONE-2",
+    "category": "uv_filter",
+    "mechanism": "Estrogen agonist + anti-thyroid",
+    "severity": "high",
+    "pubchem": {
+      "cid": 8571,
+      "molecular_weight": "246.21",
+      "molecular_formula": "C13H10O5",
+      "smiles": null,
+      "inchikey": "WXNRYSGJLQFHBR-UHFFFAOYSA-N",
+      "iupac_name": "bis(2,4-dihydroxyphenyl)methanone",
+      "xlogp": 2.4
+    },
+    "toxicity": {
+      "total_bioassays": 0,
+      "endocrine_assays": 0,
+      "active_endocrine": 0,
+      "activity_ratio": 0.0
+    },
+    "risk_score": 36.0
+  }
+]
